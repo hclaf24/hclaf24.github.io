@@ -1,0 +1,25 @@
+{
+  "portfolio": [
+    {
+      "id": "1",
+      "src": "./img/bookstore-mockup.png",
+      "title": "Book Store",
+      "description": "A MERN stack application allowing users to create, read, update, and delete books.",
+      "link": "https://claflin-bookstore.onrender.com/"
+    },
+    {
+      "id": "2",
+      "src": "./img/lighthouse-lighting-mockup.png",
+      "title": "Lighthouse Lighting",
+      "description": "A simple React application built using Vite and Tailwindcss for a lighting company.",
+      "link": "https://lighthouselighting.netlify.app/"
+    },
+    {
+      "id": "3",
+      "src": "./img/todoGrayBg.png",
+      "title": "Todo List",
+      "description": "A modern React to-do list app with drag-and-drop task reordering, built using Vite for fast development and optimized builds.",
+      "link": "https://hclaf24.github.io/todoList/"
+    }
+  ]
+}
