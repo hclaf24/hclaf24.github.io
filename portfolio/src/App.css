@@ -6,15 +6,6 @@ body {
   overflow-x: hidden;
 }
 
-body {
-  margin: 0;
-  font-family: "Montserrat", serif;
-  -webkit-font-smoothing: "Montserrat", serif;
-  -moz-osx-font-smoothing: "Montserrat", serif;
-  font-style: normal;
-  font-size: 12px;
-}
-
 h1,
 h2,
 h3,
@@ -30,15 +21,26 @@ ul {
 }
 
 :root {
-  --heading-color: #282938;
-  --white: #ffffff;
   --smoky-black: #0b0a07ff;
-
-  --thistle: #d9bdc5ff;
-  --pistachio: #86cd82ff;
-  --hunter-green: #4b644aff;
+  --dark-sage: #3E6646;
+  --olive-green: #607948;
+  --light-sage: #89A882;
+  --warm-khaki: #CDB285;
+  --soft-celadon: #C8D5B2;
+  --parchment: #F2E6D9;
+  --chalk-white: #FEF8F5;
 
   --navHeight: 6em;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", serif;
+  -webkit-font-smoothing: "Montserrat", serif;
+  -moz-osx-font-smoothing: "Montserrat", serif;
+  font-style: normal;
+  font-size: 12px;
+  background-color: var(--chalk-white);
 }
 
 .btn {
@@ -99,7 +101,7 @@ h3 {
 }
 
 .sectionTitle {
-  color: var(--heading-color);
+  color: var(--smoky-black);
   font-size: 21px;
   text-align: center;
   font-style: normal;
@@ -114,8 +116,8 @@ h3 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 .5em;
-  background: var(--white);
+  padding: 0 1em;
+  background: var(--chalk-white);
   box-shadow: 0px 5.333px 80px 0 rgba(0, 0, 0, 0.1);
   height: var(--navHeight);
   position: fixed;
@@ -134,7 +136,7 @@ h3 {
   list-style: none;
   display: flex;
   align-items: center;
-  gap: 42.667px;
+  gap: 2em;
   text-decoration: none;
 }
 
@@ -156,7 +158,7 @@ h3 {
 }
 
 .navbarActiveContent {
-  border-bottom: 1px solid var(--pistachio);
+  border-bottom: .1em solid var(--light-sage);
 }
 
 /* END of Navbar Style */
@@ -164,7 +166,14 @@ h3 {
 /* Hero Section Style */
 
 .heroSection>img {
-  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-25%);
+  height: 100vh;
+  width: auto;
+  max-width: none;
+  z-index: 1;
 }
 
 .heroSectionContent {
@@ -172,11 +181,11 @@ h3 {
   z-index: 10;
   text-align: center;
   padding: 1em 2em 2em;
-  background-color: white;
+  background-color: var(--chalk-white);
 }
 
 .heroSectionTitle {
-  color: var(--heading-color);
+  color: var(--smoky-black);
   font-size: 36px;
   font-weight: 700;
   align-self: stretch;
@@ -197,17 +206,24 @@ h3 {
   align-items: center;
   padding: 1em;
   min-height: 100vh;
-  /* width: 100%; */
+  overflow: hidden;
 }
 
 .heroWrapper {
   position: relative;
   width: 100%;
-  width: -webkit-fill-available;
-  height: -webkit-fill-available;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  z-index: 2;
+  gap: 2em;
+}
+
+.scrollToAbout {
+  z-index: 10;
+  background: none;
+  border: none;
 }
 
 /* END of Hero Section Style */
@@ -219,16 +235,23 @@ h3 {
   padding: 1em 2em;
   align-items: center;
   justify-content: center;
-  gap: 4em;
+  gap: 2em;
   grid-template-columns: repeat(2, 1fr);
 }
 
 .aboutSectionBox {
   max-width: 50em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
 }
 
 .aboutImg {
   max-width: 20em;
+}
+
+.flowerImg {
+  fill: var(--dark-sage);
 }
 
 /* END of About Me */
@@ -236,10 +259,10 @@ h3 {
 /* Portfolio */
 .portfolioSection {
   display: flex;
-  padding: 4em 3em;
+  padding: 1em 2em;
   flex-direction: column;
   align-items: flex-start;
-  gap: 80px;
+  gap: 2em;
 }
 
 .portfolioContainerBox {
@@ -255,6 +278,12 @@ h3 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+}
+
+.aboutSectionDescriptionBox {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
 }
 
 .portfolioSectionContainer {
@@ -280,7 +309,7 @@ h3 {
   flex-direction: column;
   align-items: flex-start;
   flex: 1 0 0;
-  background: var(--white);
+  background: var(--chalk-white);
   box-shadow: 0 0 2em 0 rgba(0, 0, 0, 0.15);
   cursor: pointer;
   border-radius: .5em;
@@ -296,25 +325,25 @@ h3 {
 }
 
 .portfolioSectionTitle {
-  color: var(--heading-color);
+  color: var(--smoky-black);
 }
 
 .portfolioLink {
   text-decoration: none;
   display: flex;
   gap: 1em;
-  border-bottom: 1px solid var(--hunter-green);
+  border-bottom: .1em solid var(--olive-green);
   padding-bottom: 1em;
   font-weight: 600;
 }
 
 .portfolioSectionCard:hover path {
-  stroke: var(--pistachio);
+  stroke: var(--light-sage);
 }
 
 .githubBtn {
-  color: var(--white);
-  background-color: var(--pistachio);
+  color: var(--chalk-white);
+  background-color: var(--light-sage);
   border: none;
   display: flex;
   flex-direction: row;
@@ -325,7 +354,7 @@ h3 {
 }
 
 .githubBtn:hover {
-  background-color: var(--hunter-green);
+  background-color: var(--dark-sage);
 }
 
 .githubBtn>img {
@@ -342,7 +371,7 @@ h3 {
   padding: 1em;
   flex-direction: column;
   align-items: flex-start;
-  background: var(--hunter-green);
+  background: var(--dark-sage);
   align-items: center;
   align-self: stretch;
 }
@@ -407,7 +436,7 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: rgba(255, 255, 255);
+  background-color: var(--chalk-white);
   top: -20rem;
   left: 0;
   width: 100%;
@@ -482,7 +511,10 @@ h3 {
   }
 
   .heroSection>img {
+    position: static;
+    transform: none;
     width: 100%;
+    height: auto;
   }
 
   .heroSectionTitle,

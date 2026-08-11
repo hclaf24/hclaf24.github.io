@@ -2,7 +2,7 @@ export default function AboutMe() {
   return (
     <section id="AboutMe" className="aboutSection">
       <img src="./img/about-me.png" alt="About Me" className="aboutImg" />
-      <div className="aboutSectionBox">
+      <div id="AboutSectionBox" className="aboutSectionBox">
         <div className="titleContainer">
           <p className="sectionTitle">About</p>
           <h1>About Me</h1>
@@ -13,6 +13,7 @@ export default function AboutMe() {
           <p className="aboutSectionDescription">I believe in creating meaningful, user-focused experiences and thrive on bringing ideas to life, whether through technology or on a canvas. Thanks for stopping by! Feel free to explore my work and reach out.</p>
         </div>
       </div>
+      <img src="./img/flower.svg" alt="Flower" className="flowerImg" />
     </section>
   )
 }
